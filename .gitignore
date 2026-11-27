@@ -1,0 +1,40 @@
+# Rust
+/target/
+liquidation-bot/target/
+**/*.rs.bk
+# Cargo.lock is committed — reproducible builds for smart contracts
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Stellar
+.soroban/
+*.wasm.d
+
+# Reference repos (cloned locally, not committed)
+/reference/
+
+# Environment
+.env
+.env.local
+
+contracts/vault/test_snapshots/
+contracts/oracle-adaptor/test_snapshots/
+contracts/blend-oracle-adaptor/test_snapshots/
+contracts/token/test_snapshots/
+contracts/bridge-handler/test_snapshots/
+contracts/mock-oracle/test_snapshots/
+liquidation-bot/config.testnet.toml
+
+
+# Stale artifacts
+Helix Stellar/
+axelar-examples/
+helix-mongolian-spring/

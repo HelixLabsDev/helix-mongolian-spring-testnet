@@ -1,0 +1,5 @@
+[toolchain]
+# Pinned: the workspace's locked dependencies (ethnum 1.5.2) do not compile on Rust 1.97.
+channel = "1.94.0"
+targets = ["wasm32v1-none", "wasm32-unknown-unknown"]
+components = ["rustfmt", "clippy"]
