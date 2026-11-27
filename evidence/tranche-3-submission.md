@@ -1,10 +1,17 @@
 # Tranche 3 Evidence Packet
 
+> **Note, November 2026.** This packet is a record from May 2026. It holds the testnet
+> evidence prepared then for the first design: an Ethereum liquid staking token bridged to
+> Stellar testnet. Tranche 3 itself is not complete. The product has since moved to hstXDC and
+> the tranche is being delivered on Stellar mainnet; see
+> https://github.com/HelixLabsDev/helix-mongolian-summer-mainnet. Where this page says
+> "complete", read "complete as testnet evidence on 15 May 2026".
+
 Updated: 2026-05-15
 
 ## Simple Takeaway
 
-T3 is complete for bridge, liquidation, and dashboard evidence.
+As of 15 May 2026, the testnet evidence for bridge, liquidation, and dashboard was complete.
 
 This packet backs the demo video with the exact evidence reviewers need: the Sepolia to Stellar bridge path, the Soroban liquidation path, the dashboard surface, and the regression tests.
 
